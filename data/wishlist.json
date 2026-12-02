@@ -2,10 +2,54 @@
   "user": "156631516",
   "type": "wish",
   "label": "想看",
-  "total_declared": 659,
-  "fetched": 647,
-  "fetched_at": "2026-12-01T00:01:27+0000",
+  "total_declared": 660,
+  "fetched": 648,
+  "fetched_at": "2026-12-02T00:01:27+0000",
   "movies": [
+    {
+      "id": "35876302",
+      "cid": "5003199353",
+      "title": "晒后假日",
+      "aka": [
+        "Aftersun",
+        "日丽(台)",
+        "日丽追忆(港) [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/35876302/",
+      "cover": "data/posters/35876302.jpg",
+      "year": "2022",
+      "mark_date": "2026-12-01",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "英国",
+        "美国"
+      ],
+      "genres": [
+        "剧情"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "101分钟",
+      "intro_raw": "2022-05-21(戛纳电影节) / 2022-10-21(美国) / 保罗·麦斯卡 / 弗兰基·科里奥 / 西莉亚·罗森-豪尔 / 萨莉·梅瑟姆 / 艾斯·帕拉克 / 索菲亚·拉玛诺瓦 / 布鲁克林·托尔森 / 斯派克·费恩 / 弗兰克·科利奥 / 哈里·佩迪奥斯 / 英国 / 美国 / 夏洛特·威尔斯 / 101分钟 / 晒后假日 / 剧情 / 夏洛特·威尔斯 Charlotte Wells / 英语",
+      "people": [
+        "保罗·麦斯卡",
+        "弗兰基·科里奥",
+        "西莉亚·罗森-豪尔",
+        "萨莉·梅瑟姆",
+        "艾斯·帕拉克",
+        "索菲亚·拉玛诺瓦",
+        "布鲁克林·托尔森",
+        "斯派克·费恩",
+        "弗兰克·科利奥",
+        "哈里·佩迪奥斯",
+        "夏洛特·威尔斯",
+        "晒后假日",
+        "夏洛特·威尔斯 Charlotte Wells"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2880990688.jpg"
+    },
     {
       "id": "35322132",
       "cid": "4987765021",
