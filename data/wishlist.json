@@ -2,9 +2,9 @@
   "user": "156631516",
   "type": "wish",
   "label": "想看",
-  "total_declared": 660,
-  "fetched": 648,
-  "fetched_at": "2026-12-03T00:01:29+0000",
+  "total_declared": 659,
+  "fetched": 647,
+  "fetched_at": "2026-12-04T00:01:23+0000",
   "movies": [
     {
       "id": "35876302",
@@ -93,33 +93,6 @@
         "亚历山大·布罗姆 Alexander Brom"
       ],
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935294362.jpg"
-    },
-    {
-      "id": "36777371",
-      "cid": "4969218769",
-      "title": "Cunk&#39;s Quest for Meaning",
-      "aka": [],
-      "url": "https://movie.douban.com/subject/36777371/",
-      "cover": "data/posters/36777371.png",
-      "year": "2026",
-      "mark_date": "2026-10-19",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "英国"
-      ],
-      "genres": [
-        "喜剧"
-      ],
-      "languages": [
-        "英语"
-      ],
-      "runtime": "75分钟",
-      "intro_raw": "2026(未定) / 戴安·摩根 / 英国 / 75分钟 / 喜剧 / 英语",
-      "people": [
-        "戴安·摩根"
-      ],
-      "cover_remote": "https://asset.doubanio.com/cuphead/movie-static/pics/movie_default_small.png"
     },
     {
       "id": "38422419",
@@ -12978,13 +12951,14 @@
         "英语"
       ],
       "runtime": "91 分钟",
-      "intro_raw": "1995-07-28 / 里奥·菲茨帕特里克 / 贾斯汀·皮尔斯 / 科洛·塞维尼 / Joseph Chan / 罗莎里奥·道森 / 美国 / 拉里·克拉克 / 91 分钟 / 半熟少年 / 犯罪 / 剧情 / Harmony Korine / 英语",
+      "intro_raw": "1995-07-28 / 里奥·菲茨帕特里克 / 贾斯汀·皮尔斯 / 科洛·塞维尼 / Joseph Chan / 罗莎里奥·道森 / 哈莫尼·科林 / 美国 / 拉里·克拉克 / 91 分钟 / 半熟少年 / 犯罪 / 剧情 / Harmony Korine / 英语",
       "people": [
         "里奥·菲茨帕特里克",
         "贾斯汀·皮尔斯",
         "科洛·塞维尼",
         "Joseph Chan",
         "罗莎里奥·道森",
+        "哈莫尼·科林",
         "拉里·克拉克",
         "半熟少年",
         "Harmony Korine"
@@ -18798,7 +18772,7 @@
         "英语"
       ],
       "runtime": "208分钟",
-      "intro_raw": "乔治·哈里森 / 保罗·麦卡特尼 / 林戈·斯塔尔 / 埃里克·克莱普顿 / 帕蒂·博伊德 / 丹尼·哈里逊 / 约翰·列侬 / 特瑞·吉列姆 / 杰夫·林恩 / 美国 / www.hbo.com/documentaries/george-harrison-living-in-the-material-world / 马丁·斯科塞斯 / 208分钟 / 乔治·哈里森：活在物质世界 / 传记 / 纪录片 / 音乐 / 英语",
+      "intro_raw": "乔治·哈里森 / 保罗·麦卡特尼 / 林戈·斯塔尔 / 埃里克·克莱普顿 / 帕蒂·博伊德 / 丹尼·哈里逊 / 约翰·列侬 / 特瑞·吉列姆 / 杰夫·林恩 / 简·伯金 / 美国 / www.hbo.com/documentaries/george-harrison-living-in-the-material-world / 马丁·斯科塞斯 / 208分钟 / 乔治·哈里森：活在物质世界 / 传记 / 纪录片 / 音乐 / 英语",
       "people": [
         "乔治·哈里森",
         "保罗·麦卡特尼",
@@ -18809,6 +18783,7 @@
         "约翰·列侬",
         "特瑞·吉列姆",
         "杰夫·林恩",
+        "简·伯金",
         "www.hbo.com",
         "documentaries",
         "george-harrison-living-in-the-material-world",
@@ -19626,11 +19601,11 @@
         "英语"
       ],
       "runtime": "8分钟",
-      "intro_raw": "2018-07-30(英国) / 凯瑟琳·塔特 / 杰玛·阿特登 / 嘉玛·陈 / 艾米莉亚·克拉克 / 汤姆·希德勒斯顿 / 菲丽希缇·琼斯 / 琳娜·海蒂 / 弗洛伦丝·皮尤 / 斯塔西·马汀 / 梁佩诗 / 英国 / 杰西卡·斯维尔 / 女主角 / 8分钟 / 女主角 / 喜剧 / 短片 / 杰西卡·斯维尔 Jessica Swale / 英语",
+      "intro_raw": "2018-07-30(英国) / 凯瑟琳·塔特 / 杰玛·阿特登 / 陈静 / 艾米莉亚·克拉克 / 汤姆·希德勒斯顿 / 菲丽希缇·琼斯 / 琳娜·海蒂 / 弗洛伦丝·皮尤 / 斯塔西·马汀 / 梁佩诗 / 英国 / 杰西卡·斯维尔 / 女主角 / 8分钟 / 女主角 / 喜剧 / 短片 / 杰西卡·斯维尔 Jessica Swale / 英语",
       "people": [
         "凯瑟琳·塔特",
         "杰玛·阿特登",
-        "嘉玛·陈",
+        "陈静",
         "艾米莉亚·克拉克",
         "汤姆·希德勒斯顿",
         "菲丽希缇·琼斯",
