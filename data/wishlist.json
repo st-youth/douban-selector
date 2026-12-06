@@ -2,10 +2,100 @@
   "user": "156631516",
   "type": "wish",
   "label": "想看",
-  "total_declared": 659,
-  "fetched": 647,
-  "fetched_at": "2026-12-05T00:01:26+0000",
+  "total_declared": 661,
+  "fetched": 649,
+  "fetched_at": "2026-12-06T00:01:26+0000",
   "movies": [
+    {
+      "id": "10745405",
+      "cid": "5006020141",
+      "title": "冒牌家庭",
+      "aka": [
+        "We&#39;re the Millers",
+        "名瞒戆族(港)",
+        "全家就是米家(台)"
+      ],
+      "url": "https://movie.douban.com/subject/10745405/",
+      "cover": "data/posters/10745405.jpg",
+      "year": "2013",
+      "mark_date": "2026-12-05",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "喜剧"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "110分钟",
+      "intro_raw": "2013-08-07(美国) / 詹妮弗·安妮斯顿 / 杰森·苏戴奇斯 / 威尔·保尔特 / 艾玛·罗伯茨 / 艾德·赫尔姆斯 / 尼克·奥弗曼 / 凯瑟琳·哈恩 / 莫莉·奎恩 / 托莫·希思黎 / 马克·L·扬 / 美国 / werethemillers.warnerbros.com / 罗森·马歇尔·瑟伯 / 110分钟 / 118分钟(加长版) / 冒牌家庭 / 喜剧 / Bob Fisher / Steve Faber / 希恩·安德鲁斯 Sean Anders / John Morris / 英语",
+      "people": [
+        "詹妮弗·安妮斯顿",
+        "杰森·苏戴奇斯",
+        "威尔·保尔特",
+        "艾玛·罗伯茨",
+        "艾德·赫尔姆斯",
+        "尼克·奥弗曼",
+        "凯瑟琳·哈恩",
+        "莫莉·奎恩",
+        "托莫·希思黎",
+        "马克·L·扬",
+        "werethemillers.warnerbros.com",
+        "罗森·马歇尔·瑟伯",
+        "118分钟(加长版)",
+        "冒牌家庭",
+        "Bob Fisher",
+        "Steve Faber",
+        "希恩·安德鲁斯 Sean Anders",
+        "John Morris"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1996365758.jpg"
+    },
+    {
+      "id": "1295728",
+      "cid": "5006002335",
+      "title": "早餐俱乐部",
+      "aka": [
+        "The Breakfast Club",
+        "早餐俱乐部 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/1295728/",
+      "cover": "data/posters/1295728.jpg",
+      "year": "1985",
+      "mark_date": "2026-12-05",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "喜剧",
+        "剧情"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "97 分钟",
+      "intro_raw": "1985-02-07 / 艾米利奥·艾斯特维兹 / 安东尼·迈克尔·豪尔 / 约翰·卡普洛斯 / 贾德·尼尔森 / 莫利·林沃德 / 艾丽·西蒂 / 保罗·格里森 / 约翰·休斯 / 罗恩·迪恩 / 美国 / 约翰·休斯 / 97 分钟 / 早餐俱乐部 / 喜剧 / 剧情 / 约翰·休斯 John Hughes / 英语",
+      "people": [
+        "艾米利奥·艾斯特维兹",
+        "安东尼·迈克尔·豪尔",
+        "约翰·卡普洛斯",
+        "贾德·尼尔森",
+        "莫利·林沃德",
+        "艾丽·西蒂",
+        "保罗·格里森",
+        "约翰·休斯",
+        "罗恩·迪恩",
+        "约翰·休斯",
+        "早餐俱乐部",
+        "约翰·休斯 John Hughes"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2200935928.jpg"
+    },
     {
       "id": "35876302",
       "cid": "5003199353",
@@ -5762,7 +5852,7 @@
         "李唯 Wei Li",
         "张贤亮 Xianliang Zhang"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2187640623.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933917427.jpg"
     },
     {
       "id": "26876532",
