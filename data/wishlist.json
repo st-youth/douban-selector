@@ -2,10 +2,57 @@
   "user": "156631516",
   "type": "wish",
   "label": "想看",
-  "total_declared": 661,
-  "fetched": 649,
-  "fetched_at": "2026-12-08T00:01:16+0000",
+  "total_declared": 662,
+  "fetched": 650,
+  "fetched_at": "2026-12-09T00:01:17+0000",
   "movies": [
+    {
+      "id": "1294183",
+      "cid": "5009474307",
+      "title": "黑洞频率",
+      "aka": [
+        "Frequency",
+        "隔世救未来",
+        "生死频率 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/1294183/",
+      "cover": "data/posters/1294183.jpg",
+      "year": "2000",
+      "mark_date": "2026-12-08",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "科幻",
+        "犯罪",
+        "悬疑"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "118分钟",
+      "intro_raw": "2000-04-28(美国) / 丹尼斯·奎德 / 吉姆·卡维泽 / 肖恩·多伊尔 / 伊丽莎白·米切尔 / 诺亚·艾默里奇 / 梅利莎·埃里科 / 丹尼尔·汉森 / 约旦·布里奇斯 / 斯蒂芬·约菲 / 杰克·麦科马克 / 美国 / www.warnerbros.com/frequency / 格里高利·霍布里特 / 118分钟 / 黑洞频率 / 科幻 / 犯罪 / 悬疑 / 托比·艾默里奇 Toby Emmerich / 英语",
+      "people": [
+        "丹尼斯·奎德",
+        "吉姆·卡维泽",
+        "肖恩·多伊尔",
+        "伊丽莎白·米切尔",
+        "诺亚·艾默里奇",
+        "梅利莎·埃里科",
+        "丹尼尔·汉森",
+        "约旦·布里奇斯",
+        "斯蒂芬·约菲",
+        "杰克·麦科马克",
+        "www.warnerbros.com",
+        "frequency",
+        "格里高利·霍布里特",
+        "黑洞频率",
+        "托比·艾默里奇 Toby Emmerich"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p812857342.jpg"
+    },
     {
       "id": "10745405",
       "cid": "5006020141",
@@ -235,7 +282,7 @@
         "Kali Varghese",
         "萨姆·沃德 Sam Ward"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937460613.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937797772.jpg"
     },
     {
       "id": "37143090",
