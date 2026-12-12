@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 662,
   "fetched": 650,
-  "fetched_at": "2026-12-11T00:03:58+0000",
+  "fetched_at": "2026-12-12T00:01:20+0000",
   "movies": [
     {
       "id": "1294183",
@@ -3582,7 +3582,7 @@
         "简·坎皮恩 Jane Campion",
         "托马斯·萨维奇 Thomas Savage"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2678298618.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2692066648.jpg"
     },
     {
       "id": "30137576",
@@ -23757,7 +23757,7 @@
         "汉语普通话"
       ],
       "runtime": "125 分钟",
-      "intro_raw": "1991-09-10(威尼斯电影节) / 1991-12-18(意大利) / 巩俐 / 马精武 / 何赛飞 / 曹翠芬 / 周琦 / 孔琳 / 金淑媛 / 丁惟敏 / 初晓 / 崔志刚 / 中国大陆 / 中国香港 / 中国台湾 / 张艺谋 / 125 分钟 / 剧情 / 倪震 Zhen Ni / 苏童 Tong  Su / 汉语普通话",
+      "intro_raw": "1991-09-10(威尼斯电影节) / 1991-12-18(意大利) / 巩俐 / 马精武 / 何赛飞 / 曹翠芬 / 周琦 / 孔琳 / 金淑媛 / 丁惟敏 / 初晓 / 曹增银 / 中国大陆 / 中国香港 / 中国台湾 / 张艺谋 / 125 分钟 / 剧情 / 倪震 Zhen Ni / 苏童 Tong  Su / 汉语普通话",
       "people": [
         "巩俐",
         "马精武",
@@ -23768,7 +23768,7 @@
         "金淑媛",
         "丁惟敏",
         "初晓",
-        "崔志刚",
+        "曹增银",
         "张艺谋",
         "倪震 Zhen Ni",
         "苏童 Tong  Su"
