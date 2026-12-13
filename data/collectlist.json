@@ -2,10 +2,63 @@
   "user": "156631516",
   "type": "collect",
   "label": "看过",
-  "total_declared": 732,
-  "fetched": 730,
-  "fetched_at": "2026-12-12T00:02:43+0000",
+  "total_declared": 733,
+  "fetched": 731,
+  "fetched_at": "2026-12-13T00:02:47+0000",
   "movies": [
+    {
+      "id": "4739952",
+      "cid": "5012413375",
+      "title": "初恋这件小事",
+      "aka": [
+        "สิ่งเล็กเล็กที่เรียกว่า...รัก",
+        "初恋那件小事(港)",
+        "暗恋那点小事 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/4739952/",
+      "cover": "data/posters/4739952.jpg",
+      "year": "2010",
+      "mark_date": "2026-12-12",
+      "rating": 4,
+      "comment": "",
+      "countries": [
+        "泰国"
+      ],
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "languages": [
+        "泰语",
+        "英语"
+      ],
+      "runtime": "",
+      "intro_raw": "2010-08-12(泰国) / 2012-06-05(中国大陆) / 平采娜·乐维瑟派布恩 / 马里奥·毛瑞尔 / 苏达拉·布查蓬 / 雅尼卡·桑普蕾舞 / 诺特·阿查拉那·阿瑞亚卫考 / 皮拉瓦特·赫拉巴特 / 普特鹏·普罗萨卡·那·萨克那卡林 / 华森·波克彭 / 萍吉拉·斯莉雯查潘 / 路知行 / 泰国 / sahamongkolfilm.com/saha-movie/crazy-little-thing-called-love-movie-2553/ / 普特鹏·普罗萨卡·那·萨克那卡林 / 华森·波克彭 / 118分钟(泰国) / 100分钟(中国大陆) / 初恋这件小事 / 剧情 / 喜剧 / 爱情 / 普特鹏·普罗萨卡·那·萨克那卡林 Puttipong Promsaka Na Sakolnakorn / 泰语 / 印度尼西亚语 / 英语",
+      "people": [
+        "平采娜·乐维瑟派布恩",
+        "马里奥·毛瑞尔",
+        "苏达拉·布查蓬",
+        "雅尼卡·桑普蕾舞",
+        "诺特·阿查拉那·阿瑞亚卫考",
+        "皮拉瓦特·赫拉巴特",
+        "普特鹏·普罗萨卡·那·萨克那卡林",
+        "华森·波克彭",
+        "萍吉拉·斯莉雯查潘",
+        "路知行",
+        "sahamongkolfilm.com",
+        "saha-movie",
+        "crazy-little-thing-called-love-movie-2553",
+        "普特鹏·普罗萨卡·那·萨克那卡林",
+        "华森·波克彭",
+        "118分钟(泰国)",
+        "100分钟(中国大陆)",
+        "初恋这件小事",
+        "普特鹏·普罗萨卡·那·萨克那卡林 Puttipong Promsaka Na Sakolnakorn",
+        "印度尼西亚语"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1505312273.jpg"
+    },
     {
       "id": "10594965",
       "cid": "4978827945",
