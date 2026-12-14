@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 662,
   "fetched": 650,
-  "fetched_at": "2026-12-13T00:01:18+0000",
+  "fetched_at": "2026-12-14T00:01:17+0000",
   "movies": [
     {
       "id": "1294183",
@@ -7295,8 +7295,7 @@
       "countries": [
         "美国",
         "英国",
-        "日本",
-        "墨西哥"
+        "日本"
       ],
       "genres": [
         "剧情",
@@ -7314,7 +7313,7 @@
         "塞尔维亚语"
       ],
       "runtime": "109分钟",
-      "intro_raw": "2006-09-03(威尼斯电影节) / 2006-09-22(英国) / 克里夫·欧文 / 朱丽安·摩尔 / 迈克尔·凯恩 / 丽塔·戴维斯 / 迈克尔·豪伊 / 法尔杜特·夏尔马 / 查理·汉纳姆 / Juan Gabriel Yacuzzi / Mishal Husain / Rob Curling / 美国 / 英国 / 日本 / 墨西哥 / 阿方索·卡隆 / 109分钟 / 人类之子 / 剧情 / 动作 / 科幻 / 惊悚 / Alfonso Cuarón / Timothy J. Sexton / David Arata / 马克·弗格斯 Mark Fergus / 霍克·奥斯比 Hawk Ostby / P.D.詹姆斯 P.D. James / 英语 / 德语 / 意大利语 / 罗马尼亚语 / 西班牙语 / 阿拉伯语 / 格鲁吉亚语 / 俄语 / 塞尔维亚语",
+      "intro_raw": "2006-09-03(威尼斯电影节) / 2006-09-22(英国) / 克里夫·欧文 / 朱丽安·摩尔 / 迈克尔·凯恩 / 丽塔·戴维斯 / 迈克尔·豪伊 / 法尔杜特·夏尔马 / 查理·汉纳姆 / Juan Gabriel Yacuzzi / Mishal Husain / Rob Curling / 美国 / 英国 / 日本 / 阿方索·卡隆 / 109分钟 / 人类之子 / 剧情 / 动作 / 科幻 / 惊悚 / Alfonso Cuarón / Timothy J. Sexton / David Arata / 马克·弗格斯 Mark Fergus / 霍克·奥斯比 Hawk Ostby / P.D.詹姆斯 P.D. James / 英语 / 德语 / 意大利语 / 罗马尼亚语 / 西班牙语 / 阿拉伯语 / 格鲁吉亚语 / 俄语 / 塞尔维亚语",
       "people": [
         "克里夫·欧文",
         "朱丽安·摩尔",
@@ -24605,13 +24604,14 @@
         "英语"
       ],
       "runtime": "80分钟",
-      "intro_raw": "2013-03-10(西南偏南音乐节) / 凯瑞·布朗斯汀 / 琼·杰特 / 金·戈顿 / 泰薇·盖文森 / 凯思琳·汉娜 / 美国 / 80分钟 / 朋克歌手 / 传记 / 纪录片 / 音乐 / 英语",
+      "intro_raw": "2013-03-10(西南偏南音乐节) / 凯瑞·布朗斯汀 / 琼·杰特 / 金·戈顿 / 泰薇·盖文森 / 凯思琳·汉娜 / 美国 / Sini Anderson / 80分钟 / 朋克歌手 / 传记 / 纪录片 / 音乐 / 英语",
       "people": [
         "凯瑞·布朗斯汀",
         "琼·杰特",
         "金·戈顿",
         "泰薇·盖文森",
         "凯思琳·汉娜",
+        "Sini Anderson",
         "朋克歌手"
       ],
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2159363200.jpg"
