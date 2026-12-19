@@ -2,10 +2,55 @@
   "user": "156631516",
   "type": "collect",
   "label": "看过",
-  "total_declared": 733,
-  "fetched": 731,
-  "fetched_at": "2026-12-18T00:02:44+0000",
+  "total_declared": 734,
+  "fetched": 732,
+  "fetched_at": "2026-12-19T00:02:38+0000",
   "movies": [
+    {
+      "id": "26259677",
+      "cid": "5017360368",
+      "title": "垫底辣妹",
+      "aka": [
+        "ビリギャル",
+        "奇迹补习社(港)",
+        "奇迹补习班 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/26259677/",
+      "cover": "data/posters/26259677.jpg",
+      "year": "2015",
+      "mark_date": "2026-12-18",
+      "rating": 5,
+      "comment": "",
+      "countries": [
+        "日本"
+      ],
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "languages": [
+        "日语"
+      ],
+      "runtime": "117分钟",
+      "intro_raw": "2015-05-01(日本) / 2016-04-14(中国大陆) / 有村架纯 / 伊藤淳史 / 吉田羊 / 田中哲司 / 野村周平 / 安田显 / 阿部菜渚美 / 中村靖日 / 矢岛健一 / 峰村理惠 / 日本 / www.birigal-movie.jp / 土井裕泰 / 117分钟 / 垫底辣妹 / 剧情 / 家庭 / 桥本裕志 Hiroshi Hashimoto / 日语",
+      "people": [
+        "有村架纯",
+        "伊藤淳史",
+        "吉田羊",
+        "田中哲司",
+        "野村周平",
+        "安田显",
+        "阿部菜渚美",
+        "中村靖日",
+        "矢岛健一",
+        "峰村理惠",
+        "www.birigal-movie.jp",
+        "土井裕泰",
+        "垫底辣妹",
+        "桥本裕志 Hiroshi Hashimoto"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2329080834.jpg"
+    },
     {
       "id": "4739952",
       "cid": "5012413375",
@@ -1023,7 +1068,7 @@
         "不合适也要有个限度！",
         "宫藤官九郎 Kankurô Kudô"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2905374898.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2912179128.jpg"
     },
     {
       "id": "1296519",
@@ -9043,7 +9088,7 @@
       "aka": [
         "David&#39;s Lab - Last Signs of Life",
         "异形：契约-番外 特别篇",
-        "Alien: Covenant - Last Signs of Life‎"
+        "Alien: Covenant - Last Signs of Life"
       ],
       "url": "https://movie.douban.com/subject/34966389/",
       "cover": "data/posters/34966389.jpg",
@@ -17777,7 +17822,7 @@
         "英语"
       ],
       "runtime": "122分钟",
-      "intro_raw": "2008-11-21(美国) / 2009-11-25(中国大陆) / 2027(中国大陆重映) / 克里斯汀·斯图尔特 / 罗伯特·帕丁森 / 比利·伯克 / 阿什丽·格林尼 / 妮基·瑞德 / 泰勒·洛特纳 / 埃迪·盖瑟吉 / 迈克·韦尔奇 / 安娜·肯德里克 / 凯姆·吉甘戴 / 美国 / 凯瑟琳·哈德威克 / 127分钟(中国大陆重映版) / 122分钟 / 暮光之城 / 剧情 / 爱情 / 惊悚 / 奇幻 / 梅莉莎·罗森伯格 Melissa Rosenberg / 英语",
+      "intro_raw": "2008-11-21(美国) / 2009-11-25(中国大陆) / 2027-01-13(中国大陆重映) / 克里斯汀·斯图尔特 / 罗伯特·帕丁森 / 比利·伯克 / 阿什丽·格林尼 / 妮基·瑞德 / 泰勒·洛特纳 / 埃迪·盖瑟吉 / 迈克·韦尔奇 / 安娜·肯德里克 / 凯姆·吉甘戴 / 美国 / 凯瑟琳·哈德威克 / 127分钟(中国大陆重映版) / 122分钟 / 暮光之城 / 剧情 / 爱情 / 惊悚 / 奇幻 / 梅莉莎·罗森伯格 Melissa Rosenberg / 英语",
       "people": [
         "克里斯汀·斯图尔特",
         "罗伯特·帕丁森",
@@ -17794,7 +17839,7 @@
         "暮光之城",
         "梅莉莎·罗森伯格 Melissa Rosenberg"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1869729517.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938383919.jpg"
     },
     {
       "id": "3289086",
@@ -17824,7 +17869,7 @@
         "英语"
       ],
       "runtime": "124分钟",
-      "intro_raw": "2010-06-30(美国) / 2027(中国大陆) / 克里斯汀·斯图尔特 / 罗伯特·帕丁森 / 泰勒·洛特纳 / 比利·伯克 / 阿什丽·格林尼 / 杰克逊·拉斯波恩 / 妮基·瑞德 / 凯南·鲁兹 / 伊莉莎白·里瑟 / 彼得·费辛利 / 美国 / 大卫·斯雷德 / 124分钟 / 暮光之城3：月食 / 剧情 / 爱情 / 惊悚 / 奇幻 / 梅莉莎·罗森伯格 Melissa Rosenberg / 斯蒂芬妮·梅耶 Stephenie Meyer / 英语",
+      "intro_raw": "2010-06-30(美国) / 2027-01-15(中国大陆) / 克里斯汀·斯图尔特 / 罗伯特·帕丁森 / 泰勒·洛特纳 / 比利·伯克 / 阿什丽·格林尼 / 杰克逊·拉斯波恩 / 妮基·瑞德 / 凯南·鲁兹 / 伊莉莎白·里瑟 / 彼得·费辛利 / 美国 / 大卫·斯雷德 / 124分钟 / 暮光之城3：月食 / 剧情 / 爱情 / 惊悚 / 奇幻 / 梅莉莎·罗森伯格 Melissa Rosenberg / 斯蒂芬妮·梅耶 Stephenie Meyer / 英语",
       "people": [
         "克里斯汀·斯图尔特",
         "罗伯特·帕丁森",
@@ -17841,7 +17886,7 @@
         "梅莉莎·罗森伯格 Melissa Rosenberg",
         "斯蒂芬妮·梅耶 Stephenie Meyer"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p533676600.jpg"
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938384016.jpg"
     },
     {
       "id": "1309021",
@@ -18368,7 +18413,7 @@
         "英语"
       ],
       "runtime": "130分钟",
-      "intro_raw": "2009-11-20(美国) / 2027(中国大陆) / 克里斯汀·斯图尔特 / 罗伯特·帕丁森 / 泰勒·洛特纳 / 达科塔·范宁 / 安娜·肯德里克 / 杰米·坎贝尔·鲍尔 / 阿什丽·格林尼 / 麦克·辛 / 杰克逊·拉斯波恩 / 妮基·瑞德 / 美国 / www.newmoonthemovie.com / 克里斯·韦兹 / 130分钟 / 暮光之城2：新月 / 剧情 / 爱情 / 惊悚 / 奇幻 / Melissa Rosenberg / 英语",
+      "intro_raw": "2009-11-20(美国) / 2027-01-14(中国大陆) / 克里斯汀·斯图尔特 / 罗伯特·帕丁森 / 泰勒·洛特纳 / 达科塔·范宁 / 安娜·肯德里克 / 杰米·坎贝尔·鲍尔 / 阿什丽·格林尼 / 麦克·辛 / 杰克逊·拉斯波恩 / 妮基·瑞德 / 美国 / www.newmoonthemovie.com / 克里斯·韦兹 / 130分钟 / 暮光之城2：新月 / 剧情 / 爱情 / 惊悚 / 奇幻 / Melissa Rosenberg / 英语",
       "people": [
         "克里斯汀·斯图尔特",
         "罗伯特·帕丁森",
@@ -18385,7 +18430,7 @@
         "暮光之城2：新月",
         "Melissa Rosenberg"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p850945243.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938383999.jpg"
     },
     {
       "id": "27133303",
@@ -31501,7 +31546,7 @@
       "aka": [
         "American Ultra",
         "美式极端",
-        "废柴特务(台)"
+        "废柴特务(台) [可播放]"
       ],
       "url": "https://movie.douban.com/subject/25763555/",
       "cover": "data/posters/25763555.jpg",
