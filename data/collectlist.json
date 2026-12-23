@@ -4,7 +4,7 @@
   "label": "看过",
   "total_declared": 734,
   "fetched": 732,
-  "fetched_at": "2026-12-22T00:02:43+0000",
+  "fetched_at": "2026-12-23T00:02:43+0000",
   "movies": [
     {
       "id": "26259677",
@@ -3286,7 +3286,7 @@
       "title": "钛",
       "aka": [
         "Titane",
-        "变钛(港) [可播放]"
+        "变钛(港)"
       ],
       "url": "https://movie.douban.com/subject/34820925/",
       "cover": "data/posters/34820925.jpg",
@@ -5319,7 +5319,7 @@
       "aka": [
         "アイネクライネ ナハトムジーク",
         "小小夜曲(台)",
-        "Little Nights, Little Love [可播放]"
+        "Little Nights, Little Love"
       ],
       "url": "https://movie.douban.com/subject/30165542/",
       "cover": "data/posters/30165542.jpg",
@@ -8477,7 +8477,7 @@
       "aka": [
         "The Tragedy of Macbeth",
         "森林复活记(台)",
-        "浴血金銮殿(港) [可播放]"
+        "浴血金銮殿(港)"
       ],
       "url": "https://movie.douban.com/subject/1437096/",
       "cover": "data/posters/1437096.jpg",
@@ -13085,7 +13085,7 @@
       "title": "梅尔罗斯",
       "aka": [
         "Patrick Melrose",
-        "浮生若梦 [可播放]"
+        "浮生若梦"
       ],
       "url": "https://movie.douban.com/subject/26985973/",
       "cover": "data/posters/26985973.jpg",
@@ -16566,7 +16566,7 @@
       "title": "我是歌手 第三季",
       "aka": [
         "我是歌手3",
-        "I Am A Singer Season 3 [可播放]"
+        "I Am A Singer Season 3"
       ],
       "url": "https://movie.douban.com/subject/26261185/",
       "cover": "data/posters/26261185.jpg",
@@ -18706,7 +18706,7 @@
       "title": "纵横四海",
       "aka": [
         "縱橫四海",
-        "Once a Thief [可播放]"
+        "Once a Thief"
       ],
       "url": "https://movie.douban.com/subject/1295409/",
       "cover": "data/posters/1295409.jpg",
@@ -20080,8 +20080,7 @@
       "cid": "1313920449",
       "title": "拽妹黛薇儿 第三季",
       "aka": [
-        "Daria Season 3",
-        "[可播放]"
+        "Daria Season 3"
       ],
       "url": "https://movie.douban.com/subject/26583811/",
       "cover": "data/posters/26583811.jpg",
@@ -20847,7 +20846,7 @@
       "aka": [
         "Day &amp; Night",
         "阳光昼与阴郁夜",
-        "白天与夜晚 [可播放]"
+        "白天与夜晚"
       ],
       "url": "https://movie.douban.com/subject/4718352/",
       "cover": "data/posters/4718352.jpg",
@@ -21229,7 +21228,7 @@
       "aka": [
         "Partly Cloudy",
         "局部多云",
-        "部分多云 [可播放]"
+        "部分多云"
       ],
       "url": "https://movie.douban.com/subject/3734350/",
       "cover": "data/posters/3734350.jpg",
@@ -21591,9 +21590,7 @@
       "id": "3314870",
       "cid": "1319865234",
       "title": "潜伏",
-      "aka": [
-        "[可播放]"
-      ],
+      "aka": [],
       "url": "https://movie.douban.com/subject/3314870/",
       "cover": "data/posters/3314870.jpg",
       "year": "2008",
@@ -23596,8 +23593,7 @@
       "cid": "1313920361",
       "title": "拽妹黛薇儿 第二季",
       "aka": [
-        "Daria Season 2",
-        "[可播放]"
+        "Daria Season 2"
       ],
       "url": "https://movie.douban.com/subject/26583810/",
       "cover": "data/posters/26583810.jpg",
@@ -23633,7 +23629,7 @@
       "title": "拽妹黛薇儿 第一季",
       "aka": [
         "Daria Season 1",
-        "跩妹黛薇兒 [可播放]"
+        "跩妹黛薇兒"
       ],
       "url": "https://movie.douban.com/subject/1839600/",
       "cover": "data/posters/1839600.jpg",
@@ -25694,7 +25690,7 @@
       "aka": [
         "3 Idiots",
         "三个傻瓜(台)",
-        "作死不离3兄弟(港) [可播放]"
+        "作死不离3兄弟(港)"
       ],
       "url": "https://movie.douban.com/subject/3793023/",
       "cover": "data/posters/3793023.jpg",
@@ -27505,7 +27501,7 @@
         "简·皮克瓦 Jan Pinkava",
         "吉姆·卡波比安科 Jim Capobianco"
       ],
-      "cover_remote": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p1803013091.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p465603739.jpg"
     },
     {
       "id": "2131459",
@@ -27716,7 +27712,7 @@
       "aka": [
         "There&#39;s Something About Mary",
         "都是玛丽惹的祸",
-        "哈拉玛丽 [可播放]"
+        "哈拉玛丽"
       ],
       "url": "https://movie.douban.com/subject/1294165/",
       "cover": "data/posters/1294165.jpg",
@@ -27864,7 +27860,7 @@
       "aka": [
         "Sweeney Todd: The Demon Barber of Fleet Street",
         "魔街理发师(港)",
-        "疯狂理发师：伦敦首席恶魔剃刀手(台) [可播放]"
+        "疯狂理发师：伦敦首席恶魔剃刀手(台)"
       ],
       "url": "https://movie.douban.com/subject/1820145/",
       "cover": "data/posters/1820145.jpg",
@@ -28288,7 +28284,7 @@
       "aka": [
         "Iron Man 3",
         "铁甲奇侠3(港)",
-        "钢铁人3(台) [可播放]"
+        "钢铁人3(台)"
       ],
       "url": "https://movie.douban.com/subject/3231742/",
       "cover": "data/posters/3231742.jpg",
@@ -32002,7 +31998,7 @@
       "title": "触手可及",
       "aka": [
         "触手可及：一部关于陈冠希的纪录片",
-        "BEING EDC [可播放]"
+        "BEING EDC"
       ],
       "url": "https://movie.douban.com/subject/26673226/",
       "cover": "data/posters/26673226.jpg",

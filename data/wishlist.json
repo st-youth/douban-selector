@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 663,
   "fetched": 651,
-  "fetched_at": "2026-12-22T00:01:18+0000",
+  "fetched_at": "2026-12-23T00:01:19+0000",
   "movies": [
     {
       "id": "37154591",
@@ -613,7 +613,7 @@
       "title": "内陆惊魂",
       "aka": [
         "Wake in Fright",
-        "假期惊魂 [可播放]"
+        "假期惊魂"
       ],
       "url": "https://movie.douban.com/subject/1300892/",
       "cover": "data/posters/1300892.jpg",
@@ -2249,7 +2249,7 @@
       "aka": [
         "À plein temps",
         "全速通勤",
-        "失速母亲(台) [可播放]"
+        "失速母亲(台)"
       ],
       "url": "https://movie.douban.com/subject/35338562/",
       "cover": "data/posters/35338562.jpg",
@@ -3253,7 +3253,7 @@
       "aka": [
         "La vie de bohème",
         "波希米亚人生",
-        "波西米亚生活 [可播放]"
+        "波西米亚生活"
       ],
       "url": "https://movie.douban.com/subject/1299877/",
       "cover": "data/posters/1299877.jpg",
@@ -3636,8 +3636,7 @@
       "cid": "3377846624",
       "title": "记忆",
       "aka": [
-        "Memoria",
-        "[可播放]"
+        "Memoria"
       ],
       "url": "https://movie.douban.com/subject/30137576/",
       "cover": "data/posters/30137576.jpg",
@@ -4756,7 +4755,7 @@
       "aka": [
         "紅の豚",
         "飞天红猪侠(港)",
-        "Porco Rosso [可播放]"
+        "Porco Rosso"
       ],
       "url": "https://movie.douban.com/subject/1291838/",
       "cover": "data/posters/1291838.jpg",
@@ -4801,7 +4800,7 @@
       "aka": [
         "崖の上のポニョ",
         "悬崖上的金鱼姬",
-        "悬崖上的金鱼公主 [可播放]"
+        "悬崖上的金鱼公主"
       ],
       "url": "https://movie.douban.com/subject/1959877/",
       "cover": "data/posters/1959877.jpg",
@@ -4957,10 +4956,11 @@
         "日语"
       ],
       "runtime": "59分钟",
-      "intro_raw": "2018-06-28(英国) / 伊藤诗织 / 安倍晋三 / 英国 / 埃里卡·詹金 / 59分钟 / 日本之耻 / 纪录片 / 英语 / 日语",
+      "intro_raw": "2018-06-28(英国) / 伊藤诗织 / 安倍晋三 / 山口敬之 / 英国 / 埃里卡·詹金 / 59分钟 / 日本之耻 / 纪录片 / 英语 / 日语",
       "people": [
         "伊藤诗织",
         "安倍晋三",
+        "山口敬之",
         "埃里卡·詹金",
         "日本之耻"
       ],
@@ -7883,7 +7883,7 @@
       "aka": [
         "Κυνόδοντας",
         "犬齿之家(台)",
-        "非普通教欲(台) [可播放]"
+        "非普通教欲(台)"
       ],
       "url": "https://movie.douban.com/subject/3706859/",
       "cover": "data/posters/3706859.jpg",
@@ -8860,8 +8860,7 @@
       "cid": "2526830403",
       "title": "丹麦女孩",
       "aka": [
-        "The Danish Girl",
-        "[可播放]"
+        "The Danish Girl"
       ],
       "url": "https://movie.douban.com/subject/3071604/",
       "cover": "data/posters/3071604.jpg",
@@ -9898,7 +9897,7 @@
       "aka": [
         "Kick-Ass",
         "劲揪侠(港)",
-        "特攻联盟(台) [可播放]"
+        "特攻联盟(台)"
       ],
       "url": "https://movie.douban.com/subject/3148748/",
       "cover": "data/posters/3148748.jpg",
@@ -9993,7 +9992,7 @@
       "aka": [
         "Dark Waters",
         "追击黑水真相(港)",
-        "黑水风暴(台) [可播放]"
+        "黑水风暴(台)"
       ],
       "url": "https://movie.douban.com/subject/30331959/",
       "cover": "data/posters/30331959.jpg",
@@ -12087,7 +12086,7 @@
       "aka": [
         "Ničija zemlja",
         "三不管地带(台)",
-        "无人地带 [可播放]"
+        "无人地带"
       ],
       "url": "https://movie.douban.com/subject/1306303/",
       "cover": "data/posters/1306303.jpg",
@@ -12590,7 +12589,7 @@
       "aka": [
         "Dead Men Don&#39;t Wear Plaid",
         "大侦探对大明星",
-        "死人不穿格子 [可播放]"
+        "死人不穿格子"
       ],
       "url": "https://movie.douban.com/subject/1293547/",
       "cover": "data/posters/1293547.jpg",
@@ -12861,7 +12860,7 @@
       "aka": [
         "Shall we ダンス?",
         "谈谈情，跳跳舞",
-        "大家來跳舞 [可播放]"
+        "大家來跳舞"
       ],
       "url": "https://movie.douban.com/subject/1308010/",
       "cover": "data/posters/1308010.jpg",
@@ -13175,7 +13174,7 @@
         "意大利语"
       ],
       "runtime": "139分钟",
-      "intro_raw": "1993-08-31(威尼斯电影节) / 1993-10-01(美国) / 丹尼尔·戴-刘易斯 / 米歇尔·菲佛 / 薇诺娜·瑞德 / 亚历克西斯·史密斯 / 罗伯特·肖恩·莱纳德 / 理查德·E·格兰特 / 亚历克·马克温 / 杰拉丁·卓别林 / 玛丽·贝丝·赫特 / 斯图亚特·维尔森 / 美国 / 马丁·斯科塞斯 / 139分钟 / 纯真年代 / 剧情 / 爱情 / 杰伊·考克斯 Jay Cocks / 马丁·斯科塞斯 Martin Scorsese / 伊迪丝·沃顿 Edith Wharton / 英语 / 意大利语",
+      "intro_raw": "1993-08-31(威尼斯电影节) / 1993-10-01(美国) / 丹尼尔·戴-刘易斯 / 米歇尔·菲佛 / 薇诺娜·瑞德 / 亚历克西斯·史密斯 / 罗伯特·肖恩·莱纳德 / 理查德·E·格兰特 / 亚历克·马克温 / 杰拉丁·卓别林 / 玛丽·贝丝·赫特 / 斯图亚特·维尔森 / 美国 / 马丁·斯科塞斯 / 139分钟 / 纯真年代 / 剧情 / 爱情 / 杰伊·考克斯 Jay Cocks / 马丁·斯科塞斯 Martin Scorsese / 英语 / 意大利语",
       "people": [
         "丹尼尔·戴-刘易斯",
         "米歇尔·菲佛",
@@ -13190,8 +13189,7 @@
         "马丁·斯科塞斯",
         "纯真年代",
         "杰伊·考克斯 Jay Cocks",
-        "马丁·斯科塞斯 Martin Scorsese",
-        "伊迪丝·沃顿 Edith Wharton"
+        "马丁·斯科塞斯 Martin Scorsese"
       ],
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2217023868.jpg"
     },
@@ -13839,7 +13837,7 @@
       "aka": [
         "Sorry We Missed You",
         "对不起，错过你(港)",
-        "抱歉我们错过你了(台) [可播放]"
+        "抱歉我们错过你了(台)"
       ],
       "url": "https://movie.douban.com/subject/30209084/",
       "cover": "data/posters/30209084.jpg",
@@ -15306,7 +15304,7 @@
       "aka": [
         "生きてるだけで、愛。",
         "我，为爱而活(台)",
-        "活着，就是爱 [可播放]"
+        "活着，就是爱"
       ],
       "url": "https://movie.douban.com/subject/30139756/",
       "cover": "data/posters/30139756.jpg",
@@ -16876,7 +16874,7 @@
       "aka": [
         "Her",
         "触不到的她(港)",
-        "云端情人(台) [可播放]"
+        "云端情人(台)"
       ],
       "url": "https://movie.douban.com/subject/6722879/",
       "cover": "data/posters/6722879.jpg",
@@ -17157,7 +17155,7 @@
       "aka": [
         "The Normal Heart",
         "平常心",
-        "常人之心(台) [可播放]"
+        "常人之心(台)"
       ],
       "url": "https://movie.douban.com/subject/6776051/",
       "cover": "data/posters/6776051.jpg",
@@ -17873,7 +17871,7 @@
       "aka": [
         "Kung Fury",
         "功夫之怒(港)",
-        "功夫厉(台) [可播放]"
+        "功夫厉(台)"
       ],
       "url": "https://movie.douban.com/subject/25802407/",
       "cover": "data/posters/25802407.jpg",
@@ -18337,7 +18335,7 @@
       "aka": [
         "Toy Story of Terror!",
         "玩具总动员之恐怖故事",
-        "Toy Story Toons [可播放]"
+        "Toy Story Toons"
       ],
       "url": "https://movie.douban.com/subject/20515892/",
       "cover": "data/posters/20515892.jpg",
@@ -20008,7 +20006,7 @@
       "aka": [
         "Piper",
         "小鹬初登场(台)",
-        "派珀历险记 [可播放]"
+        "派珀历险记"
       ],
       "url": "https://movie.douban.com/subject/26766869/",
       "cover": "data/posters/26766869.jpg",
@@ -24099,7 +24097,7 @@
         "超人总动员2",
         "布拉德·伯德 Brad Bird"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2262946373.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2525767397.jpg"
     },
     {
       "id": "26816086",
@@ -24532,7 +24530,7 @@
       "aka": [
         "Eyes Wide Shut",
         "紧闭双眼",
-        "睁大双眼 [可播放]"
+        "睁大双眼"
       ],
       "url": "https://movie.douban.com/subject/1300275/",
       "cover": "data/posters/1300275.jpg",
@@ -24580,7 +24578,7 @@
       "aka": [
         "Dogville",
         "厄夜变奏曲",
-        "狗城 [可播放]"
+        "狗城"
       ],
       "url": "https://movie.douban.com/subject/1298759/",
       "cover": "data/posters/1298759.jpg",
@@ -24877,7 +24875,7 @@
       "title": "爱的捆绑",
       "aka": [
         "Undo",
-        "爱的捆绑 [可播放]"
+        "爱的捆绑"
       ],
       "url": "https://movie.douban.com/subject/1308543/",
       "cover": "data/posters/1308543.jpg",
@@ -26029,7 +26027,7 @@
       "aka": [
         "변호인",
         "逆权大状(港)",
-        "正义辩护人(台) [可播放]"
+        "正义辩护人(台)"
       ],
       "url": "https://movie.douban.com/subject/21937445/",
       "cover": "data/posters/21937445.jpg",
@@ -26345,8 +26343,7 @@
       "cid": "1313920516",
       "title": "拽妹黛薇儿 第五季",
       "aka": [
-        "Daria Season 5",
-        "[可播放]"
+        "Daria Season 5"
       ],
       "url": "https://movie.douban.com/subject/26583813/",
       "cover": "data/posters/26583813.jpg",
@@ -26376,8 +26373,7 @@
       "cid": "1313920489",
       "title": "拽妹黛薇儿 第四季",
       "aka": [
-        "Daria Season 4",
-        "[可播放]"
+        "Daria Season 4"
       ],
       "url": "https://movie.douban.com/subject/26583812/",
       "cover": "data/posters/26583812.jpg",
@@ -27518,7 +27514,7 @@
       "aka": [
         "となりのトトロ",
         "邻居托托罗",
-        "邻家的豆豆龙 [可播放]"
+        "邻家的豆豆龙"
       ],
       "url": "https://movie.douban.com/subject/1291560/",
       "cover": "data/posters/1291560.jpg",
@@ -27760,7 +27756,7 @@
       "aka": [
         "Brokeback Mountain",
         "断臂山",
-        "BBM [可播放]"
+        "BBM"
       ],
       "url": "https://movie.douban.com/subject/1418834/",
       "cover": "data/posters/1418834.jpg",
@@ -28431,7 +28427,7 @@
       "aka": [
         "더 테러 라이브",
         "死亡“动”新闻(港)",
-        "恐怖攻击直播(台) [可播放]"
+        "恐怖攻击直播(台)"
       ],
       "url": "https://movie.douban.com/subject/21360417/",
       "cover": "data/posters/21360417.jpg",
@@ -28860,7 +28856,7 @@
       "aka": [
         "Requiem for a Dream",
         "噩梦挽歌(台)",
-        "迷上瘾(港) [可播放]"
+        "迷上瘾(港)"
       ],
       "url": "https://movie.douban.com/subject/1292270/",
       "cover": "data/posters/1292270.jpg",
