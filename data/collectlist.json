@@ -4,7 +4,7 @@
   "label": "看过",
   "total_declared": 734,
   "fetched": 732,
-  "fetched_at": "2026-12-23T00:02:43+0000",
+  "fetched_at": "2026-12-24T00:02:55+0000",
   "movies": [
     {
       "id": "26259677",
@@ -16542,7 +16542,7 @@
         "汉语普通话"
       ],
       "runtime": "100分钟",
-      "intro_raw": "2016-01-15(中国大陆) / 李玟 / 张信哲 / 李克勤 / 徐佳莹 / 黄致列 / 容祖儿 / 信 / 赵传 / 老狼 / 王晰 / 中国大陆 / 洪涛 / 都艳 / 我是歌手(中国) / 100分钟 / 音乐 / 真人秀 / 汉语普通话",
+      "intro_raw": "2016-01-15(中国大陆) / 李玟 / 张信哲 / 李克勤 / 徐佳莹 / 黄致列 / 容祖儿 / 信 / 赵传 / 老狼 / 王晰 / 中国大陆 / 洪涛 / 都艳 / 孙莉 / 我是歌手(中国) / 100分钟 / 音乐 / 真人秀 / 汉语普通话",
       "people": [
         "李玟",
         "张信哲",
@@ -16556,6 +16556,7 @@
         "王晰",
         "洪涛",
         "都艳",
+        "孙莉",
         "我是歌手(中国)"
       ],
       "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2310086376.jpg"
@@ -16630,7 +16631,7 @@
         "汉语普通话"
       ],
       "runtime": "90分钟",
-      "intro_raw": "2013-01-18(中国大陆) / 陈羽凡 / 胡海泉 / 尚雯婕 / 黄贯中 / 沙宝亮 / 齐秦 / 辛晓琪 / 彭佳慧 / 杨宗纬 / 黄绮珊 / 中国大陆 / www.hunantv.com/v/2012/wsgs/ / 洪涛 / 90分钟 / 音乐 / 真人秀 / 汉语普通话",
+      "intro_raw": "2013-01-18(中国大陆) / 陈羽凡 / 胡海泉 / 尚雯婕 / 黄贯中 / 沙宝亮 / 齐秦 / 辛晓琪 / 彭佳慧 / 杨宗纬 / 黄绮珊 / 中国大陆 / www.hunantv.com/v/2012/wsgs/ / 洪涛 / 洪啸 / 孙莉 / 90分钟 / 音乐 / 真人秀 / 汉语普通话",
       "people": [
         "陈羽凡",
         "胡海泉",
@@ -16645,7 +16646,9 @@
         "www.hunantv.com",
         "v",
         "wsgs",
-        "洪涛"
+        "洪涛",
+        "洪啸",
+        "孙莉"
       ],
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2187872257.jpg"
     },
@@ -27501,7 +27504,7 @@
         "简·皮克瓦 Jan Pinkava",
         "吉姆·卡波比安科 Jim Capobianco"
       ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p465603739.jpg"
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p1411413214.jpg"
     },
     {
       "id": "2131459",
