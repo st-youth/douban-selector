@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 663,
   "fetched": 651,
-  "fetched_at": "2026-12-24T00:01:32+0000",
+  "fetched_at": "2026-12-25T00:01:19+0000",
   "movies": [
     {
       "id": "37154591",
@@ -471,15 +471,16 @@
         "英语"
       ],
       "runtime": "30分钟",
-      "intro_raw": "2016-12-29(英国) / 戴安·摩根 / 英国 / 洛里·鲍尔斯 / 30分钟 / 扯蛋圣诞史 / 喜剧 / Charlie Brooker / Jason Hazeley / 英语",
+      "intro_raw": "2016-12-29(英国) / 戴安·摩根 / 英国 / 洛里·鲍尔斯 / 30分钟 / 扯蛋圣诞史 / 喜剧 / Charlie Brooker / Jason Hazeley / Joel Morris / 英语",
       "people": [
         "戴安·摩根",
         "洛里·鲍尔斯",
         "扯蛋圣诞史",
         "Charlie Brooker",
-        "Jason Hazeley"
+        "Jason Hazeley",
+        "Joel Morris"
       ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2921784984.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938559177.jpg"
     },
     {
       "id": "26713480",
@@ -10271,21 +10272,23 @@
       "languages": [
         "英语"
       ],
-      "runtime": "116 分钟",
-      "intro_raw": "1988-09-23 / 杰瑞米·艾恩斯 / 詹妮薇芙·布卓 / 雪莉·道格拉斯 / 史蒂芬·莱克 / 海迪·冯·帕利斯克 / 大卫·柯南伯格 / 陆珍 / 芭芭拉·戈登 / 加拿大 / 大卫·柯南伯格 / 116 分钟 / 孽扣 / 剧情 / 爱情 / 惊悚 / David Cronenberg / Norman Snider / 英语",
+      "runtime": "116分钟",
+      "intro_raw": "1988-09-23 / 杰瑞米·艾恩斯 / 詹妮薇芙·布卓 / 海迪·冯·帕利斯克 / 芭芭拉·戈登 / 雪莉·道格拉斯 / 史蒂芬·莱克 / Nick Nichols / Lynne Cormack / Damir Andrei / Miriam Newhouse / 加拿大 / 大卫·柯南伯格 / 116分钟 / 孽扣 / 剧情 / 爱情 / 惊悚 / 大卫·柯南伯格 David Cronenberg / 诺曼·斯奈德 Norman Snider / 英语",
       "people": [
         "杰瑞米·艾恩斯",
         "詹妮薇芙·布卓",
+        "海迪·冯·帕利斯克",
+        "芭芭拉·戈登",
         "雪莉·道格拉斯",
         "史蒂芬·莱克",
-        "海迪·冯·帕利斯克",
-        "大卫·柯南伯格",
-        "陆珍",
-        "芭芭拉·戈登",
+        "Nick Nichols",
+        "Lynne Cormack",
+        "Damir Andrei",
+        "Miriam Newhouse",
         "大卫·柯南伯格",
         "孽扣",
-        "David Cronenberg",
-        "Norman Snider"
+        "大卫·柯南伯格 David Cronenberg",
+        "诺曼·斯奈德 Norman Snider"
       ],
       "cover_remote": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2187073171.jpg"
     },
