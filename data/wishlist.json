@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 664,
   "fetched": 652,
-  "fetched_at": "2026-12-31T00:01:27+0000",
+  "fetched_at": "2027-01-01T00:01:16+0000",
   "movies": [
     {
       "id": "1292895",
@@ -18756,8 +18756,9 @@
         "英语"
       ],
       "runtime": "",
-      "intro_raw": "2016-11-14 / 美国 /  / 发声：来自唱片音乐前沿的故事 / 英语",
+      "intro_raw": "2016-11-14 / 汉斯·季默 / 美国 /  / 发声：来自唱片音乐前沿的故事 / 英语",
       "people": [
+        "汉斯·季默",
         "发声：来自唱片音乐前沿的故事"
       ],
       "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2387893955.jpg"
